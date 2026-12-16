@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560">
+<rect width="880" height="560" rx="24" fill="#030b24"/>
+<text x="48" y="52" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#e8f0ff">ARA 131 · Radar de estratégias</text>
+<text x="48" y="82" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#93a8d8">demonstração · nível geral 53% (em construção)</text>
+<polygon points="440.0,238.8 486.2,285.0 440.0,331.2 393.8,285.0" fill="none" stroke="#1d2f5e" stroke-width="1.5"/>
+<polygon points="440.0,192.5 532.5,285.0 440.0,377.5 347.5,285.0" fill="none" stroke="#1d2f5e" stroke-width="1.5"/>
+<polygon points="440.0,146.2 578.8,285.0 440.0,423.8 301.2,285.0" fill="none" stroke="#1d2f5e" stroke-width="1.5"/>
+<polygon points="440.0,100.0 625.0,285.0 440.0,470.0 255.0,285.0" fill="none" stroke="#1d2f5e" stroke-width="1.5"/>
+<line x1="440" y1="285" x2="440.0" y2="100.0" stroke="#1d2f5e" stroke-width="1.5"/>
+<text x="440.0" y="62.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#c7d6ff">Planejamento · 56%</text>
+<line x1="440" y1="285" x2="625.0" y2="285.0" stroke="#1d2f5e" stroke-width="1.5"/>
+<text x="663.0" y="285.0" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#c7d6ff">Elaboração · 78%</text>
+<line x1="440" y1="285" x2="440.0" y2="470.0" stroke="#1d2f5e" stroke-width="1.5"/>
+<text x="440.0" y="508.0" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#c7d6ff">Recuperação ativa · 22%</text>
+<line x1="440" y1="285" x2="255.0" y2="285.0" stroke="#1d2f5e" stroke-width="1.5"/>
+<text x="217.0" y="285.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#c7d6ff">Monitoramento · 56%</text>
+<polygon points="440.0,181.4 584.3,285.0 440.0,325.7 336.4,285.0" fill="rgba(59,130,246,0.35)" stroke="#3b82f6" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="440.0" cy="181.4" r="7" fill="#60a5fa"/>
+<circle cx="584.3" cy="285.0" r="7" fill="#60a5fa"/>
+<circle cx="440.0" cy="325.7" r="7" fill="#60a5fa"/>
+<circle cx="336.4" cy="285.0" r="7" fill="#60a5fa"/>
+</svg>
